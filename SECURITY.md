@@ -15,3 +15,5 @@ We will acknowledge your report within 2 business days and work with you to reso
 ## Thank You
 
 We appreciate your help in keeping our students and school community safe. Thank you for your responsible disclosure!
+
+This policy was adopted by the Mergington High IT Club in December 2026.
