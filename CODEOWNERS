@@ -1,0 +1,10 @@
+# Core functionality - changes here should be rare!
+/src/app.py @super-naiba
+/src/backend/database.py @super-naiba
+/src/backend/routers/auth.py @super-naiba
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @super-naiba
+
+# All code owners are the repo owner for now
+
